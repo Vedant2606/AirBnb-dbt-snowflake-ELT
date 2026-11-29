@@ -1,7 +1,7 @@
 aws_dbt_snowflake_project:
   outputs:
     dev:
-      account: NZXGXDA-SO47028
+      account: ********
       database: AIRBNB
       password: **********
       role: ACCOUNTADMIN
